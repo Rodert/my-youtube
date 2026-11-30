@@ -1,19 +1,8 @@
 # YouTube 视频
 
-频道视频目录每 6 小时同步一次，按发布时间倒序展示。
-
-下载数据：[CSV](data/youtube_videos.csv) · [JSON](data/youtube_videos.json)
-
-## 配置与运行
-
-1. 在 [config.json](config.json) 设置 YouTube 频道地址，支持 `@handle`、`/channel/ID` 和 `/user/用户名`。
-2. 在 Google Cloud 启用 YouTube Data API v3，并在仓库 Settings → Secrets and variables → Actions 添加 `YOUTUBE_API_KEY`。没有密钥或 API 请求失败时，自动改用 yt-dlp。需要登录验证年龄的视频可能缺少发布时间。
-3. 到 Actions → Sync YouTube Videos → Run workflow 手动运行。启用独立站点时，在 Settings → Pages 将 Source 设为 GitHub Actions。
-
-本地运行先安装 `python3 -m pip install -r requirements.txt`，再执行 `python3 scripts/sync_videos.py`。同步按视频 ID 更新已有记录并追加新视频，保留源列表中暂时缺失的历史记录。
-GitHub 托管运行器上的 yt-dlp 可能遇到 YouTube 登录验证。配置 `YOUTUBE_API_KEY` 可优先使用官方接口。采集失败时保留上次的数据，无变化时跳过提交。
-
 共收录 172 个视频。
+
+下载数据 · [CSV](data/youtube_videos.csv) · [JSON](data/youtube_videos.json)
 
 | 封面 | 标题 | 发布时间 | 链接 |
 | --- | --- | --- | --- |
