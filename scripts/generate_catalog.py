@@ -97,9 +97,9 @@ def build_readme(videos):
     lines = [
         "# YouTube 视频",
         "",
-        f"共收录 {len(videos)} 个视频。",
+        "[在线查看视频看板](https://rodert.github.io/my-youtube/)",
         "",
-        "下载数据 · [CSV](data/youtube_videos.csv) · [JSON](data/youtube_videos.json)",
+        f"共收录 {len(videos)} 个视频。",
         "",
         "| 封面 | 标题 | 发布时间 | 链接 |",
         "| --- | --- | --- | --- |",
