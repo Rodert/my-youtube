@@ -8,7 +8,7 @@
 
 ## 视频同步
 
-GitHub Actions 每 6 小时同步一次，也可以在 **Actions → Sync YouTube Videos → Run workflow** 手动触发。
+GitHub Actions 每周日 10:00（中国标准时间）同步一次，也可以在 **Actions → Sync YouTube Videos → Run workflow** 手动触发。
 
 本地运行时，在仓库根目录执行：
 
